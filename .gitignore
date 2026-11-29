@@ -4,3 +4,6 @@ __pycache__/
 .ruff_cache/
 results/cache/
 Claude outputs/
+
+notebooks/ML-Project-for-ECE/
+notebooks/wte2_run/
